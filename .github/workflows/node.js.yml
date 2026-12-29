@@ -37,7 +37,7 @@ jobs:
       #continue-on-error: true
 
     - name: Save cache
-      uses: actions/cache/save@v4
+      uses: actions/cache/save@v6
       if: always()
       env:
         cache-name: cache_data
