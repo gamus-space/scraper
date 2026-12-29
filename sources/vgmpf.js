@@ -25,6 +25,7 @@ const EMPTY_GALLERY = [];
 
 async function fetchGame({ url, composer, publishers, song_pattern, song_count, song_ignore, rate, samples }, source, options) {
 	const html = await (await fetch(url)).text();
+	console.log(html)
 	if (html.includes('This site is experiencing technical difficulties')) {
 		console.log('retry...')
 		await setTimeout(2000);
