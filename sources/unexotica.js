@@ -104,13 +104,10 @@ async function fetchGame(url, source) {
 	const developers = xpath.select(".//tr[normalize-space(th/text()) = 'Team(s)']/td/a/text()", infobox).map(t => t.data);
 	const publishers = xpath.select(".//tr[normalize-space(th/text()) = 'Publisher(s)']/td/a/text()", infobox).map(t => t.data);
 	const year = parseInt(xpath.select("normalize-space(.//tr[normalize-space(th/text()) = 'Year published']/td)", infobox)) || null;
-	const music = xpath.select1("//h2/span[normalize-space() = 'UnExoticA Music Files']", doc);
-	const followingHeaders = xpath.select("../following-sibling::*[name() = 'h3' or name() = 'h2' or name() = 'h1']", music);
-	const nextSection = followingHeaders.find(h => h.nodeName != 'h3');
-	const childHeaders = takeUntil(followingHeaders, nextSection).filter(h => !/CDDA/.test(h.textContent));
-	//const childChapters = childHeaders.map((h, i) => takeUntil(xpath.select("./following-sibling::*", h), childHeaders[i+1] || nextSection));
-	const urls = childHeaders.map(h => xpath.select1("string(./following-sibling::*//a/@href)", h));
-	const tables = childHeaders.map(h => xpath.select1("./following-sibling::table[contains(@class, 'filetable')]", h));
+	const subsections = xpath.select('//div[@id="bodyContent"]//h3', doc);
+	const urls = subsections.map(sub => xpath.select1('../..//a/@href', sub)).map(({ value }) => value);
+	const files = subsections.map(sub => xpath.select1('string(../..//a)', sub));
+	const tables = xpath.select('//div[@id="bodyContent"]//table[@class="filetable"]', doc);
 	const linksSection = xpath.select1("//h2[normalize-space() = 'External Links']/../following-sibling::ul", doc);
 	const links = await fetchGalleries([...(linksSection && xpath.select("li", linksSection).map(item => ({
 		title: xpath.select1('normalize-space(./a[1]/text())', item),
@@ -118,7 +115,7 @@ async function fetchGame(url, source) {
 		url: xpath.select1('string(./a[1]/@href)', item),
 	}))) ?? [], ...EXTRA_LINKS.filter(link => link.title === title)]);
 	const galleryCount = countGalleries(links);
-	console.log(title, childHeaders.map(h => xpath.select("string(./span[1]/@id)", h)), { gallery: galleryCount });
+	console.log(title, files, { gallery: galleryCount });
 	if (galleryCount === 0 && !EMPTY_GALLERY.includes(title))
 		throw new Error('empty gallery');
 	let cwd = [];
@@ -127,9 +124,8 @@ async function fetchGame(url, source) {
 		const name = xpath.select("normalize-space(./td[1]/text())", row);
 		const size = parseInt(xpath.select("string(./td[2])", row)) || null;
 		const composer = xpath.select("string(./td[3])", row);
-		const game = xpath.select("string(./td[4])", row);
-		cwd[xpath.select("count(./td[1]/a[contains(@class, 'image')])", row)] = name;
-		const path = xpath.select("./td[1]/a[contains(@class, 'image')]", row).map((n, i) => cwd[i]).concat(name);
+		cwd[xpath.select("count(./td[1]/span[contains(@typeof, 'mw:File')])", row)] = name;
+		const path = xpath.select("./td[1]/span[contains(@typeof, 'mw:File')]", row).map((n, i) => cwd[i]).concat(name);
 		const song_link = path.join('/');
 		const song = path.slice(1).join('/');
 		return (dir || IGNORED_FILES.test(song)) ? null : { song, song_link, size, composer };
