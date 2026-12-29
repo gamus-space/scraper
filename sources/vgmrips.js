@@ -2,7 +2,7 @@ const fs = require('fs');
 
 const AdmZip = require('adm-zip');
 const fetch = require('node-fetch');
-const dom = require('xmldom').DOMParser;
+const { DOMParser } = require('xmldom');
 const xpath = require('xpath');
 
 const { countGalleries, fetchGalleries } = require('../lib/gallery');
@@ -63,7 +63,7 @@ async function fetchGame(url, source, options) {
         'PC/XT': 'PC',
     };
     const html = await (await fetch(url)).text();
-    const doc = new dom({ errorHandler: {
+    const doc = new DOMParser({ errorHandler: {
         warning: w => {},
         error: e => {},
         fatalError: e => { console.error(e) },

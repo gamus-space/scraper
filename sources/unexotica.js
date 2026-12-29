@@ -7,7 +7,7 @@ const { setTimeout } = require('node:timers/promises');
 
 const AdmZip = require('adm-zip');
 const fetch = require('node-fetch');
-const dom = require('xmldom').DOMParser;
+const { DOMParser } = require('xmldom');
 const xpath = require('xpath');
 
 const amiga = require('../lib/amiga');
@@ -97,7 +97,7 @@ async function fetchGame(url, source) {
 		}
 	}
 
-	const doc = new dom().parseFromString(html);
+	const doc = new DOMParser({ errorHandler: () => {} }).parseFromString(html);
 	const infobox = xpath.select1("//table[contains(@class, 'infobox')]", doc);
 	const title = normalizeName(xpath.select("normalize-space(.//tr[1]/th/i)", infobox));
 	//const composers = xpath.select(".//tr[normalize-space(th/text()) = 'Composer(s)']/td/a/text()", infobox).map(t => t.data);
@@ -111,7 +111,7 @@ async function fetchGame(url, source) {
 	//const childChapters = childHeaders.map((h, i) => takeUntil(xpath.select("./following-sibling::*", h), childHeaders[i+1] || nextSection));
 	const urls = childHeaders.map(h => xpath.select1("string(./following-sibling::*//a/@href)", h));
 	const tables = childHeaders.map(h => xpath.select1("./following-sibling::table[contains(@class, 'filetable')]", h));
-	const linksSection = xpath.select1("//h2/span[normalize-space() = 'External Links']/../following-sibling::ul", doc);
+	const linksSection = xpath.select1("//h2[normalize-space() = 'External Links']/../following-sibling::ul", doc);
 	const links = await fetchGalleries([...(linksSection && xpath.select("li", linksSection).map(item => ({
 		title: xpath.select1('normalize-space(./a[1]/text())', item),
 		site: xpath.select1('normalize-space(./a[2]/text())', item),
