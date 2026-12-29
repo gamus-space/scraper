@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "adm-zip": "^0.5.9",
-    "fetch-h2": "^3.0.2",
-    "fs-extra": "^10.1.0"
+    "fs-extra": "^10.1.0",
+    "undici": "^8.14.1"
   }
 }
