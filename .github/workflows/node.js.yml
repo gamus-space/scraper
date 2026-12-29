@@ -10,7 +10,7 @@ jobs:
 
     strategy:
       matrix:
-        node-version: ['26.x']
+        node-version: ['24.x']
 
     steps:
     - uses: actions/checkout@v7
@@ -33,8 +33,6 @@ jobs:
       run: npm ci
 
     - name: Run
-      env:
-        NODE_OPTIONS: "--no-experimental-fetch"
       run: npm run run
       #continue-on-error: true
 
