@@ -1127,6 +1127,1149 @@
     ]
   },
   {
+    "game": "Discworld",
+    "platform": "PC",
+    "developers": [
+      "Perfect 10 Productions",
+      "Teeny Weeny Games, Ltd."
+    ],
+    "publishers": [
+      "Psygnosis Limited"
+    ],
+    "year": 1995,
+    "source": "gamus",
+    "links": [
+      {
+        "title": "Discworld",
+        "site": "MobyGames",
+        "url": "https://www.mobygames.com/game/184/discworld/"
+      }
+    ],
+    "samples": "resources/samples/Discworld/SAMPLE.AD",
+    "songs": [
+      {
+        "song": "1.XMI",
+        "song_link": "resources/OPL3/Discworld/1.XMI",
+        "size": 4496,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "2.XMI",
+        "song_link": "resources/OPL3/Discworld/2.XMI",
+        "size": 7254,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "3.XMI",
+        "song_link": "resources/OPL3/Discworld/3.XMI",
+        "size": 9766,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "4.XMI",
+        "song_link": "resources/OPL3/Discworld/4.XMI",
+        "size": 4534,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "5.XMI",
+        "song_link": "resources/OPL3/Discworld/5.XMI",
+        "size": 2680,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "6.XMI",
+        "song_link": "resources/OPL3/Discworld/6.XMI",
+        "size": 4496,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "7.XMI",
+        "song_link": "resources/OPL3/Discworld/7.XMI",
+        "size": 7254,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "8.XMI",
+        "song_link": "resources/OPL3/Discworld/8.XMI",
+        "size": 15794,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "9.XMI",
+        "song_link": "resources/OPL3/Discworld/9.XMI",
+        "size": 15794,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "10.XMI",
+        "song_link": "resources/OPL3/Discworld/10.XMI",
+        "size": 2752,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "11.XMI",
+        "song_link": "resources/OPL3/Discworld/11.XMI",
+        "size": 2752,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "12.XMI",
+        "song_link": "resources/OPL3/Discworld/12.XMI",
+        "size": 2528,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "13.XMI",
+        "song_link": "resources/OPL3/Discworld/13.XMI",
+        "size": 506,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "14.XMI",
+        "song_link": "resources/OPL3/Discworld/14.XMI",
+        "size": 4534,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "15.XMI",
+        "song_link": "resources/OPL3/Discworld/15.XMI",
+        "size": 4778,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "16.XMI",
+        "song_link": "resources/OPL3/Discworld/16.XMI",
+        "size": 2282,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "17.XMI",
+        "song_link": "resources/OPL3/Discworld/17.XMI",
+        "size": 4778,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "18.XMI",
+        "song_link": "resources/OPL3/Discworld/18.XMI",
+        "size": 8412,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "19.XMI",
+        "song_link": "resources/OPL3/Discworld/19.XMI",
+        "size": 15794,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "20.XMI",
+        "song_link": "resources/OPL3/Discworld/20.XMI",
+        "size": 11926,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "21.XMI",
+        "song_link": "resources/OPL3/Discworld/21.XMI",
+        "size": 11926,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "22.XMI",
+        "song_link": "resources/OPL3/Discworld/22.XMI",
+        "size": 800,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "23.XMI",
+        "song_link": "resources/OPL3/Discworld/23.XMI",
+        "size": 2362,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "24.XMI",
+        "song_link": "resources/OPL3/Discworld/24.XMI",
+        "size": 2362,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "25.XMI",
+        "song_link": "resources/OPL3/Discworld/25.XMI",
+        "size": 2362,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "26.XMI",
+        "song_link": "resources/OPL3/Discworld/26.XMI",
+        "size": 2362,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "27.XMI",
+        "song_link": "resources/OPL3/Discworld/27.XMI",
+        "size": 2362,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "28.XMI",
+        "song_link": "resources/OPL3/Discworld/28.XMI",
+        "size": 10510,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "29.XMI",
+        "song_link": "resources/OPL3/Discworld/29.XMI",
+        "size": 2362,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "30.XMI",
+        "song_link": "resources/OPL3/Discworld/30.XMI",
+        "size": 2362,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "31.XMI",
+        "song_link": "resources/OPL3/Discworld/31.XMI",
+        "size": 12514,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "32.XMI",
+        "song_link": "resources/OPL3/Discworld/32.XMI",
+        "size": 7340,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "33.XMI",
+        "song_link": "resources/OPL3/Discworld/33.XMI",
+        "size": 7340,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "34.XMI",
+        "song_link": "resources/OPL3/Discworld/34.XMI",
+        "size": 12514,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "35.XMI",
+        "song_link": "resources/OPL3/Discworld/35.XMI",
+        "size": 4268,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "36.XMI",
+        "song_link": "resources/OPL3/Discworld/36.XMI",
+        "size": 658,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "37.XMI",
+        "song_link": "resources/OPL3/Discworld/37.XMI",
+        "size": 6588,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "38.XMI",
+        "song_link": "resources/OPL3/Discworld/38.XMI",
+        "size": 498,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "39.XMI",
+        "song_link": "resources/OPL3/Discworld/39.XMI",
+        "size": 9994,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "40.XMI",
+        "song_link": "resources/OPL3/Discworld/40.XMI",
+        "size": 9994,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "41.XMI",
+        "song_link": "resources/OPL3/Discworld/41.XMI",
+        "size": 500,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "42.XMI",
+        "song_link": "resources/OPL3/Discworld/42.XMI",
+        "size": 690,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "43.XMI",
+        "song_link": "resources/OPL3/Discworld/43.XMI",
+        "size": 9302,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "44.XMI",
+        "song_link": "resources/OPL3/Discworld/44.XMI",
+        "size": 9302,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "45.XMI",
+        "song_link": "resources/OPL3/Discworld/45.XMI",
+        "size": 4112,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "46.XMI",
+        "song_link": "resources/OPL3/Discworld/46.XMI",
+        "size": 510,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "47.XMI",
+        "song_link": "resources/OPL3/Discworld/47.XMI",
+        "size": 1556,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "48.XMI",
+        "song_link": "resources/OPL3/Discworld/48.XMI",
+        "size": 1556,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "49.XMI",
+        "song_link": "resources/OPL3/Discworld/49.XMI",
+        "size": 10396,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "50.XMI",
+        "song_link": "resources/OPL3/Discworld/50.XMI",
+        "size": 5596,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "51.XMI",
+        "song_link": "resources/OPL3/Discworld/51.XMI",
+        "size": 5596,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "52.XMI",
+        "song_link": "resources/OPL3/Discworld/52.XMI",
+        "size": 9270,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "53.XMI",
+        "song_link": "resources/OPL3/Discworld/53.XMI",
+        "size": 14434,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "54.XMI",
+        "song_link": "resources/OPL3/Discworld/54.XMI",
+        "size": 6582,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "55.XMI",
+        "song_link": "resources/OPL3/Discworld/55.XMI",
+        "size": 7466,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "56.XMI",
+        "song_link": "resources/OPL3/Discworld/56.XMI",
+        "size": 1524,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "57.XMI",
+        "song_link": "resources/OPL3/Discworld/57.XMI",
+        "size": 5672,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "58.XMI",
+        "song_link": "resources/OPL3/Discworld/58.XMI",
+        "size": 5672,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "59.XMI",
+        "song_link": "resources/OPL3/Discworld/59.XMI",
+        "size": 6914,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "60.XMI",
+        "song_link": "resources/OPL3/Discworld/60.XMI",
+        "size": 4780,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "61.XMI",
+        "song_link": "resources/OPL3/Discworld/61.XMI",
+        "size": 286,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "62.XMI",
+        "song_link": "resources/OPL3/Discworld/62.XMI",
+        "size": 3114,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "63.XMI",
+        "song_link": "resources/OPL3/Discworld/63.XMI",
+        "size": 3114,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "64.XMI",
+        "song_link": "resources/OPL3/Discworld/64.XMI",
+        "size": 3114,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "65.XMI",
+        "song_link": "resources/OPL3/Discworld/65.XMI",
+        "size": 3114,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "66.XMI",
+        "song_link": "resources/OPL3/Discworld/66.XMI",
+        "size": 6986,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "67.XMI",
+        "song_link": "resources/OPL3/Discworld/67.XMI",
+        "size": 3114,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "68.XMI",
+        "song_link": "resources/OPL3/Discworld/68.XMI",
+        "size": 1078,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "69.XMI",
+        "song_link": "resources/OPL3/Discworld/69.XMI",
+        "size": 1078,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "70.XMI",
+        "song_link": "resources/OPL3/Discworld/70.XMI",
+        "size": 8458,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "71.XMI",
+        "song_link": "resources/OPL3/Discworld/71.XMI",
+        "size": 4402,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "72.XMI",
+        "song_link": "resources/OPL3/Discworld/72.XMI",
+        "size": 8458,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "73.XMI",
+        "song_link": "resources/OPL3/Discworld/73.XMI",
+        "size": 1382,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "74.XMI",
+        "song_link": "resources/OPL3/Discworld/74.XMI",
+        "size": 10746,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "75.XMI",
+        "song_link": "resources/OPL3/Discworld/75.XMI",
+        "size": 1078,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "76.XMI",
+        "song_link": "resources/OPL3/Discworld/76.XMI",
+        "size": 704,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "77.XMI",
+        "song_link": "resources/OPL3/Discworld/77.XMI",
+        "size": 2796,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "78.XMI",
+        "song_link": "resources/OPL3/Discworld/78.XMI",
+        "size": 1524,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "79.XMI",
+        "song_link": "resources/OPL3/Discworld/79.XMI",
+        "size": 2796,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "80.XMI",
+        "song_link": "resources/OPL3/Discworld/80.XMI",
+        "size": 14552,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "81.XMI",
+        "song_link": "resources/OPL3/Discworld/81.XMI",
+        "size": 1098,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "82.XMI",
+        "song_link": "resources/OPL3/Discworld/82.XMI",
+        "size": 1098,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "83.XMI",
+        "song_link": "resources/OPL3/Discworld/83.XMI",
+        "size": 4566,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "84.XMI",
+        "song_link": "resources/OPL3/Discworld/84.XMI",
+        "size": 8412,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "85.XMI",
+        "song_link": "resources/OPL3/Discworld/85.XMI",
+        "size": 846,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "86.XMI",
+        "song_link": "resources/OPL3/Discworld/86.XMI",
+        "size": 7118,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "87.XMI",
+        "song_link": "resources/OPL3/Discworld/87.XMI",
+        "size": 10630,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "88.XMI",
+        "song_link": "resources/OPL3/Discworld/88.XMI",
+        "size": 10630,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "89.XMI",
+        "song_link": "resources/OPL3/Discworld/89.XMI",
+        "size": 10046,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "90.XMI",
+        "song_link": "resources/OPL3/Discworld/90.XMI",
+        "size": 13970,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "91.XMI",
+        "song_link": "resources/OPL3/Discworld/91.XMI",
+        "size": 4532,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "92.XMI",
+        "song_link": "resources/OPL3/Discworld/92.XMI",
+        "size": 6424,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "93.XMI",
+        "song_link": "resources/OPL3/Discworld/93.XMI",
+        "size": 3540,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "94.XMI",
+        "song_link": "resources/OPL3/Discworld/94.XMI",
+        "size": 6424,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "95.XMI",
+        "song_link": "resources/OPL3/Discworld/95.XMI",
+        "size": 2046,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "96.XMI",
+        "song_link": "resources/OPL3/Discworld/96.XMI",
+        "size": 12134,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "97.XMI",
+        "song_link": "resources/OPL3/Discworld/97.XMI",
+        "size": 4392,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "98.XMI",
+        "song_link": "resources/OPL3/Discworld/98.XMI",
+        "size": 1318,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "99.XMI",
+        "song_link": "resources/OPL3/Discworld/99.XMI",
+        "size": 8026,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "100.XMI",
+        "song_link": "resources/OPL3/Discworld/100.XMI",
+        "size": 4750,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "101.XMI",
+        "song_link": "resources/OPL3/Discworld/101.XMI",
+        "size": 10784,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "102.XMI",
+        "song_link": "resources/OPL3/Discworld/102.XMI",
+        "size": 10854,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "103.XMI",
+        "song_link": "resources/OPL3/Discworld/103.XMI",
+        "size": 4750,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "104.XMI",
+        "song_link": "resources/OPL3/Discworld/104.XMI",
+        "size": 682,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "105.XMI",
+        "song_link": "resources/OPL3/Discworld/105.XMI",
+        "size": 1430,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "106.XMI",
+        "song_link": "resources/OPL3/Discworld/106.XMI",
+        "size": 878,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "107.XMI",
+        "song_link": "resources/OPL3/Discworld/107.XMI",
+        "size": 2524,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "108.XMI",
+        "song_link": "resources/OPL3/Discworld/108.XMI",
+        "size": 3962,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "109.XMI",
+        "song_link": "resources/OPL3/Discworld/109.XMI",
+        "size": 800,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "110.XMI",
+        "song_link": "resources/OPL3/Discworld/110.XMI",
+        "size": 7616,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "111.XMI",
+        "song_link": "resources/OPL3/Discworld/111.XMI",
+        "size": 3834,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "112.XMI",
+        "song_link": "resources/OPL3/Discworld/112.XMI",
+        "size": 14384,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "113.XMI",
+        "song_link": "resources/OPL3/Discworld/113.XMI",
+        "size": 3994,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "114.XMI",
+        "song_link": "resources/OPL3/Discworld/114.XMI",
+        "size": 9080,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "115.XMI",
+        "song_link": "resources/OPL3/Discworld/115.XMI",
+        "size": 2752,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "116.XMI",
+        "song_link": "resources/OPL3/Discworld/116.XMI",
+        "size": 2752,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "117.XMI",
+        "song_link": "resources/OPL3/Discworld/117.XMI",
+        "size": 3838,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "118.XMI",
+        "song_link": "resources/OPL3/Discworld/118.XMI",
+        "size": 3838,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "119.XMI",
+        "song_link": "resources/OPL3/Discworld/119.XMI",
+        "size": 3838,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "120.XMI",
+        "song_link": "resources/OPL3/Discworld/120.XMI",
+        "size": 2752,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "121.XMI",
+        "song_link": "resources/OPL3/Discworld/121.XMI",
+        "size": 14552,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "122.XMI",
+        "song_link": "resources/OPL3/Discworld/122.XMI",
+        "size": 14552,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "123.XMI",
+        "song_link": "resources/OPL3/Discworld/123.XMI",
+        "size": 4578,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "124.XMI",
+        "song_link": "resources/OPL3/Discworld/124.XMI",
+        "size": 14192,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "125.XMI",
+        "song_link": "resources/OPL3/Discworld/125.XMI",
+        "size": 218,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "126.XMI",
+        "song_link": "resources/OPL3/Discworld/126.XMI",
+        "size": 962,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "127.XMI",
+        "song_link": "resources/OPL3/Discworld/127.XMI",
+        "size": 1530,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "128.XMI",
+        "song_link": "resources/OPL3/Discworld/128.XMI",
+        "size": 218,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "129.XMI",
+        "song_link": "resources/OPL3/Discworld/129.XMI",
+        "size": 9766,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "130.XMI",
+        "song_link": "resources/OPL3/Discworld/130.XMI",
+        "size": 9766,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "131.XMI",
+        "song_link": "resources/OPL3/Discworld/131.XMI",
+        "size": 9766,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "132.XMI",
+        "song_link": "resources/OPL3/Discworld/132.XMI",
+        "size": 9766,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "133.XMI",
+        "song_link": "resources/OPL3/Discworld/133.XMI",
+        "size": 9766,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "134.XMI",
+        "song_link": "resources/OPL3/Discworld/134.XMI",
+        "size": 9766,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "135.XMI",
+        "song_link": "resources/OPL3/Discworld/135.XMI",
+        "size": 9766,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "136.XMI",
+        "song_link": "resources/OPL3/Discworld/136.XMI",
+        "size": 9766,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "137.XMI",
+        "song_link": "resources/OPL3/Discworld/137.XMI",
+        "size": 9766,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "138.XMI",
+        "song_link": "resources/OPL3/Discworld/138.XMI",
+        "size": 9766,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "139.XMI",
+        "song_link": "resources/OPL3/Discworld/139.XMI",
+        "size": 9766,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "140.XMI",
+        "song_link": "resources/OPL3/Discworld/140.XMI",
+        "size": 9766,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "141.XMI",
+        "song_link": "resources/OPL3/Discworld/141.XMI",
+        "size": 9180,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "142.XMI",
+        "song_link": "resources/OPL3/Discworld/142.XMI",
+        "size": 13286,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "143.XMI",
+        "song_link": "resources/OPL3/Discworld/143.XMI",
+        "size": 1034,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "144.XMI",
+        "song_link": "resources/OPL3/Discworld/144.XMI",
+        "size": 6386,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "145.XMI",
+        "song_link": "resources/OPL3/Discworld/145.XMI",
+        "size": 1606,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "146.XMI",
+        "song_link": "resources/OPL3/Discworld/146.XMI",
+        "size": 1606,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "147.XMI",
+        "song_link": "resources/OPL3/Discworld/147.XMI",
+        "size": 848,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "148.XMI",
+        "song_link": "resources/OPL3/Discworld/148.XMI",
+        "size": 4706,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "149.XMI",
+        "song_link": "resources/OPL3/Discworld/149.XMI",
+        "size": 4566,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "150.XMI",
+        "song_link": "resources/OPL3/Discworld/150.XMI",
+        "size": 2752,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "151.XMI",
+        "song_link": "resources/OPL3/Discworld/151.XMI",
+        "size": 5610,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "152.XMI",
+        "song_link": "resources/OPL3/Discworld/152.XMI",
+        "size": 1794,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "153.XMI",
+        "song_link": "resources/OPL3/Discworld/153.XMI",
+        "size": 2580,
+        "composer": "Rob Lord"
+      },
+      {
+        "song": "154.XMI",
+        "song_link": "resources/OPL3/Discworld/154.XMI",
+        "size": 2580,
+        "composer": "Rob Lord"
+      }
+    ]
+  },
+  {
+    "game": "Dungeon Master II",
+    "platform": "PC",
+    "developers": [
+      "FTL Games"
+    ],
+    "publishers": [
+      "Interplay Productions"
+    ],
+    "year": 1994,
+    "source": "gamus",
+    "links": [
+      {
+        "title": "Dungeon Master II",
+        "site": "MobyGames",
+        "url": "https://www.mobygames.com/game/914/dungeon-master-ii-skullkeep/"
+      }
+    ],
+    "samples": ["resources/samples/Dungeon Master II/MELODIC.BNK", "resources/samples/Dungeon Master II/DRUM.BNK"],
+    "songs": [
+      {
+        "song": "01.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/01.HMP",
+        "size": 3319,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "02.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/02.HMP",
+        "size": 31327,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "03.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/03.HMP",
+        "size": 15597,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "04.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/04.HMP",
+        "size": 14490,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "05.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/05.HMP",
+        "size": 10701,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "06.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/06.HMP",
+        "size": 40170,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "07.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/07.HMP",
+        "size": 12477,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "08.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/08.HMP",
+        "size": 9155,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "09.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/09.HMP",
+        "size": 13465,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "10.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/10.HMP",
+        "size": 14430,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "11.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/11.HMP",
+        "size": 14693,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "12.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/12.HMP",
+        "size": 14521,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "13.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/13.HMP",
+        "size": 33893,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "14.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/14.HMP",
+        "size": 17804,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "15.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/15.HMP",
+        "size": 2983,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "16.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/16.HMP",
+        "size": 8907,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "17.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/17.HMP",
+        "size": 16398,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "18.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/18.HMP",
+        "size": 21564,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "19.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/19.HMP",
+        "size": 17019,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "20.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/20.HMP",
+        "size": 18875,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "21.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/21.HMP",
+        "size": 26187,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "22.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/22.HMP",
+        "size": 35267,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "23.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/23.HMP",
+        "size": 32013,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "24.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/24.HMP",
+        "size": 10281,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "25.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/25.HMP",
+        "size": 7014,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "26.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/26.HMP",
+        "size": 32880,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "27.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/27.HMP",
+        "size": 9983,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "28.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/28.HMP",
+        "size": 14597,
+        "composer": "Allister Brimble, Rick Jackson"
+      },
+      {
+        "song": "29.HMP",
+        "song_link": "resources/OPL3/Dungeon Master II/29.HMP",
+        "size": 8338,
+        "composer": "Allister Brimble, Rick Jackson"
+      }
+    ]
+  },
+  {
     "game": "Fatal Racing",
     "platform": "PC",
     "developers": [
@@ -1199,6 +2342,340 @@
         "song_link": "resources/OPL3/Fatal Racing/WINTWO.HMP",
         "size": 27741,
         "composer": "Neil Biggin"
+      }
+    ]
+  },
+  {
+    "game": "Fade to Black",
+    "platform": "PC",
+    "developers": [
+      "Delphine Software International"
+    ],
+    "publishers": [
+      "Electronic Arts"
+    ],
+    "year": 1995,
+    "source": "gamus",
+    "links": [
+      {
+        "title": "Fade to Black",
+        "site": "MobyGames",
+        "url": "https://www.mobygames.com/game/3015/fade-to-black/"
+      }
+    ],
+    "samples": "resources/samples/Fade to Black/SAMPLE.AD",
+    "songs": [
+      {
+        "song": "L1AMB.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L1AMB.XMI",
+        "size": 15806,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L1CBT1.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L1CBT1.XMI",
+        "size": 5254,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L1CBT2.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L1CBT2.XMI",
+        "size": 8830,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L1CBT3.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L1CBT3.XMI",
+        "size": 23712,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L1CORRI.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L1CORRI.XMI",
+        "size": 37668,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L1DRONE1.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L1DRONE1.XMI",
+        "size": 6598,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L1DRONE2.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L1DRONE2.XMI",
+        "size": 14054,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L1SPIDER.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L1SPIDER.XMI",
+        "size": 18018,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L1SUSP1.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L1SUSP1.XMI",
+        "size": 14220,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L1SUSP2.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L1SUSP2.XMI",
+        "size": 10346,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L2ASTERO.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L2ASTERO.XMI",
+        "size": 15976,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L2ASTESP.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L2ASTESP.XMI",
+        "size": 21156,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L2CBT1.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L2CBT1.XMI",
+        "size": 4476,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L2CBT3.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L2CBT3.XMI",
+        "size": 7032,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L2DRONE1.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L2DRONE1.XMI",
+        "size": 17130,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L2DRONE2.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L2DRONE2.XMI",
+        "size": 21842,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L2MINE.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L2MINE.XMI",
+        "size": 12076,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L2MINSSP.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L2MINSSP.XMI",
+        "size": 7856,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L2MRPHCH.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L2MRPHCH.XMI",
+        "size": 12676,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L2SHMFSP.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L2SHMFSP.XMI",
+        "size": 9308,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L2SHPMRF.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L2SHPMRF.XMI",
+        "size": 6752,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L3AMB.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L3AMB.XMI",
+        "size": 29712,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L3CBT1.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L3CBT1.XMI",
+        "size": 7212,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L3CBT2.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L3CBT2.XMI",
+        "size": 10014,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L3DRONE1.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L3DRONE1.XMI",
+        "size": 16114,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L3DRONE2.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L3DRONE2.XMI",
+        "size": 10822,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L3ORACLE.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L3ORACLE.XMI",
+        "size": 8604,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L3PYRAMI.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L3PYRAMI.XMI",
+        "size": 5222,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L3SPMRPH.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L3SPMRPH.XMI",
+        "size": 10898,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L3SUSP1.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L3SUSP1.XMI",
+        "size": 8610,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L3SUSP2.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L3SUSP2.XMI",
+        "size": 52514,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L4ATKBUL.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L4ATKBUL.XMI",
+        "size": 9944,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L4FLYMPH.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L4FLYMPH.XMI",
+        "size": 71068,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L4ONBULL.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L4ONBULL.XMI",
+        "size": 9214,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L4PART1.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L4PART1.XMI",
+        "size": 61774,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L4SUSP1.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L4SUSP1.XMI",
+        "size": 22166,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L4TELMP2.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L4TELMP2.XMI",
+        "size": 4432,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L4TELMPH.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L4TELMPH.XMI",
+        "size": 8734,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L5BATTLE.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L5BATTLE.XMI",
+        "size": 29224,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L5DRONE.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L5DRONE.XMI",
+        "size": 9458,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L5PART2.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L5PART2.XMI",
+        "size": 39582,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L6AMB.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L6AMB.XMI",
+        "size": 32934,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L6CBT1.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L6CBT1.XMI",
+        "size": 8362,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L6CBT2.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L6CBT2.XMI",
+        "size": 17356,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L6CBT3.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L6CBT3.XMI",
+        "size": 20524,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L6DRONE1.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L6DRONE1.XMI",
+        "size": 20578,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L6DRONE2.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L6DRONE2.XMI",
+        "size": 12812,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L6ESCAPE.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L6ESCAPE.XMI",
+        "size": 52558,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L6SUSP1.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L6SUSP1.XMI",
+        "size": 31290,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "L6SUSP2.XMI",
+        "song_link": "resources/OPL3/Fade to Black/L6SUSP2.XMI",
+        "size": 24320,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "SAVEMAP.XMI",
+        "song_link": "resources/OPL3/Fade to Black/SAVEMAP.XMI",
+        "size": 1462,
+        "composer": "Raphaël Gesqua"
+      },
+      {
+        "song": "SILENCE.XMI",
+        "song_link": "resources/OPL3/Fade to Black/SILENCE.XMI",
+        "size": 92,
+        "composer": "Raphaël Gesqua"
       }
     ]
   },
@@ -3445,10 +4922,10 @@
     "game": "Prince of Persia 2",
     "platform": "PC",
     "developers": [
-        "Brøderbund Software, Inc."
+        "Brøderbund Software, Inc."
     ],
     "publishers": [
-        "Brøderbund Software, Inc."
+        "Brøderbund Software, Inc."
     ],
     "year": 1993,
     "source": "gamus",
@@ -3465,1213 +4942,1511 @@
         "song": "ABShip1.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/ABShip1.mff",
         "size": 11185,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "ABShip2.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/ABShip2.mff",
         "size": 6106,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Approach.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Approach.mff",
         "size": 1227,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "BeatFS.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/BeatFS.mff",
         "size": 1212,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "BirdKill.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/BirdKill.mff",
         "size": 2533,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "BlueFlm2.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/BlueFlm2.mff",
         "size": 2334,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "BlueFlm3.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/BlueFlm3.mff",
         "size": 2910,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "BlueFlm4.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/BlueFlm4.mff",
         "size": 6466,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "BlueKill.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/BlueKill.mff",
         "size": 1666,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "BrgDoor.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/BrgDoor.mff",
         "size": 187,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "BrgFall.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/BrgFall.mff",
         "size": 1267,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "BrgFight.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/BrgFight.mff",
         "size": 10988,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1A.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1A.mff",
         "size": 151,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1B.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1B.mff",
         "size": 283,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1C.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1C.mff",
         "size": 135,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1D.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1D.mff",
         "size": 148,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1E.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1E.mff",
         "size": 147,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1F.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1F.mff",
         "size": 207,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1G.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1G.mff",
         "size": 111,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1H.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1H.mff",
         "size": 131,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1I.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1I.mff",
         "size": 404,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1J.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1J.mff",
         "size": 529,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1K.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1K.mff",
         "size": 283,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1L.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1L.mff",
         "size": 292,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1M.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1M.mff",
         "size": 358,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1N.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1N.mff",
         "size": 721,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1O.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1O.mff",
         "size": 282,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav1P.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav1P.mff",
         "size": 377,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2A.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2A.mff",
         "size": 1372,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2B.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2B.mff",
         "size": 1481,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2C.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2C.mff",
         "size": 2171,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2D.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2D.mff",
         "size": 1286,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2E.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2E.mff",
         "size": 1234,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2F.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2F.mff",
         "size": 887,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2G.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2G.mff",
         "size": 1569,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2H.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2H.mff",
         "size": 1162,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2I.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2I.mff",
         "size": 1387,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2J.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2J.mff",
         "size": 1248,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2K.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2K.mff",
         "size": 865,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2L.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2L.mff",
         "size": 1546,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2M.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2M.mff",
         "size": 1424,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2N.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2N.mff",
         "size": 1258,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2O.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2O.mff",
         "size": 1392,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav2P.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav2P.mff",
         "size": 1230,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav3A.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav3A.mff",
         "size": 13024,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav3B.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav3B.mff",
         "size": 11539,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav3C.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav3C.mff",
         "size": 10162,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Cav3D.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Cav3D.mff",
         "size": 11458,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Chase.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Chase.mff",
         "size": 13652,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Chasm.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Chasm.mff",
         "size": 668,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "ChessRm.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/ChessRm.mff",
         "size": 3374,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Crystal.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Crystal.mff",
         "size": 13380,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "DartKill.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/DartKill.mff",
         "size": 945,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "DesertIs.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/DesertIs.mff",
         "size": 2532,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Drink1.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Drink1.mff",
         "size": 258,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Drown.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Drown.mff",
         "size": 1600,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Escher.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Escher.mff",
         "size": 6300,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Fail.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Fail.mff",
         "size": 1045,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "FallKill.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/FallKill.mff",
         "size": 1703,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "FindSwd.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/FindSwd.mff",
         "size": 1355,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Flash.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Flash.mff",
         "size": 544,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Float.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Float.mff",
         "size": 242,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "FlyinRug.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/FlyinRug.mff",
         "size": 22508,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "FSKill.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/FSKill.mff",
         "size": 3732,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "GardKill.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/GardKill.mff",
         "size": 1682,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Happy1.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Happy1.mff",
         "size": 2319,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Happy2.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Happy2.mff",
         "size": 13140,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Happy3.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Happy3.mff",
         "size": 4018,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "HeadKill.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/HeadKill.mff",
         "size": 638,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Horse.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Horse.mff",
         "size": 1812,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "InjrHead.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/InjrHead.mff",
         "size": 1025,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "InvOff.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/InvOff.mff",
         "size": 1023,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "InvOn.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/InvOn.mff",
         "size": 2278,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "JaffKill.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/JaffKill.mff",
         "size": 688,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "JafPoof.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/JafPoof.mff",
         "size": 424,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "JPoof.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/JPoof.mff",
         "size": 226,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "KillBird.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/KillBird.mff",
         "size": 959,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "KillHead.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/KillHead.mff",
         "size": 761,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "KillSkel.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/KillSkel.mff",
         "size": 703,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "LavaKill.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/LavaKill.mff",
         "size": 3119,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "LoseSwd.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/LoseSwd.mff",
         "size": 205,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "LvCav.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/LvCav.mff",
         "size": 1024,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "LvRuins.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/LvRuins.mff",
         "size": 4472,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "LvTemple.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/LvTemple.mff",
         "size": 3624,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "OLDTragic.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/OLDTragic.mff",
         "size": 2018,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Open2a.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Open2a.mff",
         "size": 9502,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "OpenDoor.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/OpenDoor.mff",
         "size": 393,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Opening1.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Opening1.mff",
         "size": 11120,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Opening2.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Opening2.mff",
         "size": 13485,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Opening3.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Opening3.mff",
         "size": 4707,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Opening4.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Opening4.mff",
         "size": 10305,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Opening5.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Opening5.mff",
         "size": 8709,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Opening6.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Opening6.mff",
         "size": 6794,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "PsDisc1.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/PsDisc1.mff",
         "size": 14324,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "PsDisc2.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/PsDisc2.mff",
         "size": 3713,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "PsDisc3.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/PsDisc3.mff",
         "size": 2078,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "RoofA.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/RoofA.mff",
         "size": 8684,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "RoofB.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/RoofB.mff",
         "size": 8267,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "RoofC.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/RoofC.mff",
         "size": 8655,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "RoofD.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/RoofD.mff",
         "size": 8327,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "RugRoom.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/RugRoom.mff",
         "size": 5466,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "RugUp.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/RugUp.mff",
         "size": 1329,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1A.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1A.mff",
         "size": 452,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1B.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1B.mff",
         "size": 586,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1C.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1C.mff",
         "size": 999,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1D.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1D.mff",
         "size": 925,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1E.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1E.mff",
         "size": 454,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1F.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1F.mff",
         "size": 882,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1G.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1G.mff",
         "size": 503,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1H.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1H.mff",
         "size": 933,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1I.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1I.mff",
         "size": 628,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1J.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1J.mff",
         "size": 803,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1K.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1K.mff",
         "size": 823,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1L.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1L.mff",
         "size": 1422,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1M.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1M.mff",
         "size": 720,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1N.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1N.mff",
         "size": 741,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1O.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1O.mff",
         "size": 604,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins1P.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins1P.mff",
         "size": 474,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2A.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2A.mff",
         "size": 391,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2B.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2B.mff",
         "size": 601,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2C.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2C.mff",
         "size": 629,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2D.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2D.mff",
         "size": 427,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2E.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2E.mff",
         "size": 587,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2F.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2F.mff",
         "size": 601,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2G.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2G.mff",
         "size": 442,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2H.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2H.mff",
         "size": 555,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2I.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2I.mff",
         "size": 472,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2J.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2J.mff",
         "size": 824,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2K.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2K.mff",
         "size": 525,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2L.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2L.mff",
         "size": 465,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2M.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2M.mff",
         "size": 431,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2N.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2N.mff",
         "size": 419,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2O.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2O.mff",
         "size": 699,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins2P.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins2P.mff",
         "size": 567,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins3A.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins3A.mff",
         "size": 8675,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins3B.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins3B.mff",
         "size": 10828,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins3C.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins3C.mff",
         "size": 6369,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Ruins3D.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Ruins3D.mff",
         "size": 8827,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "RunIn.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/RunIn.mff",
         "size": 2094,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "ScyKill.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/ScyKill.mff",
         "size": 605,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "SeeThron.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/SeeThron.mff",
         "size": 593,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Shadow.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Shadow.mff",
         "size": 198,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "SkelKill.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/SkelKill.mff",
         "size": 1213,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "SnakKill.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/SnakKill.mff",
         "size": 730,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Spider.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Spider.mff",
         "size": 12895,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "StabKill.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/StabKill.mff",
         "size": 1037,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Succeed.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Succeed.mff",
         "size": 724,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "SuckedIn.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/SuckedIn.mff",
         "size": 1426,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "SymSink.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/SymSink.mff",
         "size": 586,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1A.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1A.mff",
         "size": 440,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1B.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1B.mff",
         "size": 435,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1C.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1C.mff",
         "size": 432,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1D.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1D.mff",
         "size": 366,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1E.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1E.mff",
         "size": 641,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1F.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1F.mff",
         "size": 477,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1G.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1G.mff",
         "size": 410,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1H.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1H.mff",
         "size": 521,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1I.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1I.mff",
         "size": 332,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1J.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1J.mff",
         "size": 521,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1K.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1K.mff",
         "size": 672,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1L.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1L.mff",
         "size": 394,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1M.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1M.mff",
         "size": 376,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1N.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1N.mff",
         "size": 421,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1O.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1O.mff",
         "size": 514,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple1P.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple1P.mff",
         "size": 530,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2A.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2A.mff",
         "size": 833,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2B.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2B.mff",
         "size": 2897,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2C.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2C.mff",
         "size": 328,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2D.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2D.mff",
         "size": 759,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2E.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2E.mff",
         "size": 699,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2F.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2F.mff",
         "size": 129,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2G.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2G.mff",
         "size": 2988,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2H.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2H.mff",
         "size": 842,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2I.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2I.mff",
         "size": 797,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2J.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2J.mff",
         "size": 147,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2K.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2K.mff",
         "size": 1218,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2L.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2L.mff",
         "size": 544,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2M.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2M.mff",
         "size": 154,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2N.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2N.mff",
         "size": 195,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2O.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2O.mff",
         "size": 563,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple2P.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple2P.mff",
         "size": 221,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple3A.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple3A.mff",
         "size": 13209,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple3B.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple3B.mff",
         "size": 11611,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple3C.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple3C.mff",
         "size": 12486,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Temple3D.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Temple3D.mff",
         "size": 10177,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "ThroFire.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/ThroFire.mff",
         "size": 1193,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Throne1.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Throne1.mff",
         "size": 871,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Throne2.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Throne2.mff",
         "size": 1646,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Throne3.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Throne3.mff",
         "size": 9668,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Throne4.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Throne4.mff",
         "size": 6874,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "ToTempl1.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/ToTempl1.mff",
         "size": 11804,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "ToTempl2.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/ToTempl2.mff",
         "size": 6427,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "ToTower.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/ToTower.mff",
         "size": 9429,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "Tragic.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/Tragic.mff",
         "size": 5240,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "TreeCk2.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/TreeCk2.mff",
         "size": 479,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "TreeCk3.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/TreeCk3.mff",
         "size": 762,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "TreeCk4.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/TreeCk4.mff",
         "size": 759,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "TreeCk5.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/TreeCk5.mff",
         "size": 966,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "TreeCk6.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/TreeCk6.mff",
         "size": 832,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "TreeCk7.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/TreeCk7.mff",
         "size": 1073,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "TreeCk8.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/TreeCk8.mff",
         "size": 697,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
       },
       {
         "song": "WallKill.mff",
         "song_link": "resources/OPL3/Prince of Persia 2/WallKill.mff",
         "size": 3405,
-        "composer": "Jonelle Adkisson"
+        "composer": "Jonelle Adkisson"
+      }
+    ]
+  },
+  {
+    "game": "Prisoner of Ice",
+    "platform": "PC",
+    "developers": [
+      "Infogrames Multimedia"
+    ],
+    "publishers": [
+      "Infogrames Multimedia"
+    ],
+    "year": 1995,
+    "source": "gamus",
+    "links": [
+      {
+        "title": "Prisoner of Ice",
+        "site": "MobyGames",
+        "url": "https://www.mobygames.com/game/376/prisoner-of-ice/"
+      }
+    ],
+    "samples": ["resources/samples/Prisoner of Ice/MELODIC.BNK", "resources/samples/Prisoner of Ice/DRUM.BNK"],
+    "songs": [
+      {
+        "song": "001.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/001.hmp",
+        "size": 4535,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "002.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/002.hmp",
+        "size": 21599,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "003.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/003.hmp",
+        "size": 21516,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "004.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/004.hmp",
+        "size": 11692,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "005.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/005.hmp",
+        "size": 7347,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "006.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/006.hmp",
+        "size": 4535,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "007.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/007.hmp",
+        "size": 7961,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "008.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/008.hmp",
+        "size": 1532,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "009.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/009.hmp",
+        "size": 2085,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "010.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/010.hmp",
+        "size": 18967,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "011.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/011.hmp",
+        "size": 2501,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "012.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/012.hmp",
+        "size": 5527,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "013.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/013.hmp",
+        "size": 4535,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "014.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/014.hmp",
+        "size": 1548,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "015.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/015.hmp",
+        "size": 8554,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "016.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/016.hmp",
+        "size": 7347,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "017.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/017.hmp",
+        "size": 25216,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "018.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/018.hmp",
+        "size": 15380,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "019.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/019.hmp",
+        "size": 15380,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "020.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/020.hmp",
+        "size": 11516,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "021.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/021.hmp",
+        "size": 6175,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "022.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/022.hmp",
+        "size": 9657,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "023.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/023.hmp",
+        "size": 2673,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "024.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/024.hmp",
+        "size": 16111,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "025.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/025.hmp",
+        "size": 10137,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "026.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/026.hmp",
+        "size": 2673,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "027.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/027.hmp",
+        "size": 15380,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "028.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/028.hmp",
+        "size": 21599,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "029.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/029.hmp",
+        "size": 8634,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "030.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/030.hmp",
+        "size": 8387,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "031.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/031.hmp",
+        "size": 4503,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "032.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/032.hmp",
+        "size": 18967,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "033.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/033.hmp",
+        "size": 5527,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "034.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/034.hmp",
+        "size": 2600,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "035.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/035.hmp",
+        "size": 20325,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "036.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/036.hmp",
+        "size": 25216,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "037.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/037.hmp",
+        "size": 4535,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "038.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/038.hmp",
+        "size": 2995,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "039.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/039.hmp",
+        "size": 18672,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "040.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/040.hmp",
+        "size": 25216,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "041.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/041.hmp",
+        "size": 2673,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "042.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/042.hmp",
+        "size": 4535,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "043.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/043.hmp",
+        "size": 4535,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "044.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/044.hmp",
+        "size": 2600,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "045.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/045.hmp",
+        "size": 18672,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
+      },
+      {
+        "song": "306.hmp",
+        "song_link": "resources/OPL3/Prisoner of Ice/306.hmp",
+        "size": 2673,
+        "composer": "Vincent Bruley, Thierry Louis Carron, Herve Cohen, Laurent P. Paret"
       }
     ]
   },
@@ -7609,6 +9384,200 @@
         "song_link": "resources/OPL3/Witchaven II/F_SONGS.68.HMP",
         "size": 2981,
         "composer": "Joe Abbati, Steve Newton"
+      }
+    ]
+  },
+  {
+    "game": "WWF WrestleMania",
+    "platform": "PC",
+    "developers": [
+      "Sculptured Software"
+    ],
+    "publishers": [
+      "Acclaim Entertainment"
+    ],
+    "year": 1995,
+    "source": "gamus",
+    "links": [
+      {
+        "title": "WWF WrestleMania",
+        "site": "MobyGames",
+        "url": "https://www.mobygames.com/game/4835/wwf-wrestlemania/"
+      }
+    ],
+    "samples": "resources/samples/WWF WrestleMania/SAMPLE.AD",
+    "songs": [
+      {
+        "song": "SBBAM.XMI",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBBAM.XMI",
+        "size": 1208,
+        "composer": "Chris Granner"
+      },
+      {
+        "song": "SBBRET.XMI",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBBRET.XMI",
+        "size": 890,
+        "composer": "Chris Granner"
+      },
+      {
+        "song": "SBDOINK.XMI",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBDOINK.XMI",
+        "size": 854,
+        "composer": "Chris Granner"
+      },
+      {
+        "song": "SBLEX.XMI",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBLEX.XMI",
+        "size": 2610,
+        "composer": "Chris Granner"
+      },
+      {
+        "song": "SBMUZIK.XMI #1",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBMUZIK.XMI#1",
+        "size": 24758,
+        "composer": "Chris Granner"
+      },
+      {
+        "song": "SBMUZIK.XMI #2",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBMUZIK.XMI#2",
+        "size": 24758,
+        "composer": "Chris Granner"
+      },
+      {
+        "song": "SBMUZIK.XMI #3",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBMUZIK.XMI#3",
+        "size": 24758,
+        "composer": "Chris Granner"
+      },
+      {
+        "song": "SBMUZIK.XMI #4",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBMUZIK.XMI#4",
+        "size": 24758,
+        "composer": "Chris Granner"
+      },
+      {
+        "song": "SBMUZIK.XMI #5",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBMUZIK.XMI#5",
+        "size": 24758,
+        "composer": "Chris Granner"
+      },
+      {
+        "song": "SBMUZIK.XMI #6",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBMUZIK.XMI#6",
+        "size": 24758,
+        "composer": "Chris Granner"
+      },
+      {
+        "song": "SBRAZOR.XMI",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBRAZOR.XMI",
+        "size": 480,
+        "composer": "Chris Granner"
+      },
+      {
+        "song": "SBSELECT.XMI",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBSELECT.XMI",
+        "size": 682,
+        "composer": "Chris Granner"
+      },
+      {
+        "song": "SBSHAWN.XMI",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBSHAWN.XMI",
+        "size": 860,
+        "composer": "Chris Granner"
+      },
+      {
+        "song": "SBTAKER.XMI",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBTAKER.XMI",
+        "size": 496,
+        "composer": "Chris Granner"
+      },
+      {
+        "song": "SBYOKO.XMI",
+        "song_link": "resources/OPL3/WWF WrestleMania/SBYOKO.XMI",
+        "size": 298,
+        "composer": "Chris Granner"
+      }
+    ]
+  },
+  {
+    "game": "Z",
+    "platform": "PC",
+    "developers": [
+      "Bitmap Brothers"
+    ],
+    "publishers": [
+      "Virgin Interactive Entertainment"
+    ],
+    "year": 1996,
+    "source": "gamus",
+    "links": [
+      {
+        "title": "Z",
+        "site": "MobyGames",
+        "url": "https://www.mobygames.com/game/346/z/"
+      }
+    ],
+    "samples": "resources/samples/Z/SAMPLE.AD",
+    "songs": [
+      {
+        "song": "C_INIT.XMI",
+        "song_link": "resources/OPL3/Z/C_INIT.XMI",
+        "size": 306,
+        "composer": "Chris Maule, David R. Punshon, Richard Wells"
+      },
+      {
+        "song": "CA1.XMI",
+        "song_link": "resources/OPL3/Z/CA1.XMI",
+        "size": 61584,
+        "composer": "Chris Maule, David R. Punshon, Richard Wells"
+      },
+      {
+        "song": "CBATTLE.XMI",
+        "song_link": "resources/OPL3/Z/CBATTLE.XMI",
+        "size": 3606,
+        "composer": "Chris Maule, David R. Punshon, Richard Wells"
+      },
+      {
+        "song": "CC1.XMI",
+        "song_link": "resources/OPL3/Z/CC1.XMI",
+        "size": 58594,
+        "composer": "Chris Maule, David R. Punshon, Richard Wells"
+      },
+      {
+        "song": "CD1.XMI",
+        "song_link": "resources/OPL3/Z/CD1.XMI",
+        "size": 61592,
+        "composer": "Chris Maule, David R. Punshon, Richard Wells"
+      },
+      {
+        "song": "CJ1.XMI",
+        "song_link": "resources/OPL3/Z/CJ1.XMI",
+        "size": 65124,
+        "composer": "Chris Maule, David R. Punshon, Richard Wells"
+      },
+      {
+        "song": "CLOSE.XMI",
+        "song_link": "resources/OPL3/Z/CLOSE.XMI",
+        "size": 10618,
+        "composer": "Chris Maule, David R. Punshon, Richard Wells"
+      },
+      {
+        "song": "COPTIONS.XMI",
+        "song_link": "resources/OPL3/Z/COPTIONS.XMI",
+        "size": 28544,
+        "composer": "Chris Maule, David R. Punshon, Richard Wells"
+      },
+      {
+        "song": "CV1.XMI",
+        "song_link": "resources/OPL3/Z/CV1.XMI",
+        "size": 58594,
+        "composer": "Chris Maule, David R. Punshon, Richard Wells"
+      },
+      {
+        "song": "CWIN.XMI",
+        "song_link": "resources/OPL3/Z/CWIN.XMI",
+        "size": 9652,
+        "composer": "Chris Maule, David R. Punshon, Richard Wells"
       }
     ]
   }
