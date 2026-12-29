@@ -6,7 +6,7 @@ const { setTimeout } = require('node:timers/promises');
 
 const AdmZip = require('adm-zip');
 const { fetch } = require('undici');
-const dom = require('xmldom').DOMParser;
+const { DOMParser } = require('xmldom');
 const xpath = require('xpath');
 
 const { countGalleries, fetchGalleries } = require('../lib/gallery');
@@ -31,7 +31,7 @@ async function fetchGame({ url, composer, publishers, song_pattern, song_count, 
 		await setTimeout(2000);
 		return fetchGame({ url, composer, publishers, song_pattern, song_count, song_ignore, rate, samples }, source, options);
 	}
-	const doc = new dom().parseFromString(html);
+	const doc = new DOMParser().parseFromString(html);
 	const infoTable = xpath.select1('//div[@id="mw-content-text"]/table[1]', doc);
 	const game = options.game || xpath.select('normalize-space(./tr[1]/td)', infoTable);
 	const metricsTable = xpath.select1('.//table', infoTable);

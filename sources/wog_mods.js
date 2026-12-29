@@ -6,7 +6,7 @@ const { URL } = require('url');
 
 const AdmZip = require('adm-zip');
 const fetch = require('node-fetch');
-const dom = require('xmldom').DOMParser;
+const { DOMParser } = require('xmldom');
 const xpath = require('xpath');
 
 const amiga = require('../lib/amiga');
@@ -65,7 +65,7 @@ const EMPTY_GALLERY = [
 
 async function fetchGame(url, source, options) {
 	const html = await (await fetch(url)).text();
-	const doc = new dom({ errorHandler: {
+	const doc = new DOMParser({ errorHandler: {
 		warning: w => {},
 		error: e => {},
 		fatalError: e => { console.error(e) },
