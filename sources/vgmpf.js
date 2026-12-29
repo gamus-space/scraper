@@ -5,7 +5,7 @@ const { URL } = require('url');
 const { setTimeout } = require('node:timers/promises');
 
 const AdmZip = require('adm-zip');
-const { fetch: fetch2 } = require('fetch-h2');
+const { fetch } = require('undici');
 const dom = require('xmldom').DOMParser;
 const xpath = require('xpath');
 
@@ -24,7 +24,7 @@ const FIXED_LINKS = Object.fromEntries(Object.entries(groupBy(FIXED_LINKS_FLAT, 
 const EMPTY_GALLERY = [];
 
 async function fetchGame({ url, composer, publishers, song_pattern, song_count, song_ignore, rate, samples }, source, options) {
-	const html = await (await fetch2(url)).text();
+	const html = await (await fetch(url)).text();
 	if (html.includes('This site is experiencing technical difficulties')) {
 		console.log('retry...')
 		await setTimeout(2000);
@@ -57,7 +57,7 @@ async function fetchGame({ url, composer, publishers, song_pattern, song_count, 
 	let files = fs.readdirSync(gameDir).sort();
 	if (files.length < song_count) {
 		console.log(`downloading ${downloadUrl} ...`);
-		const archive = await (await fetch2(downloadUrl)).arrayBuffer();
+		const archive = await (await fetch(downloadUrl)).arrayBuffer();
 		const entries = new AdmZip(Buffer.from(archive)).getEntries().filter(entry => entry.entryName.match(song_pattern));
 		entries.forEach(entry => {
 			fs.writeFileSync(`${gameDir}/${entry.name}`, entry.getData());
