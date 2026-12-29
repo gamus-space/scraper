@@ -28,8 +28,6 @@ const LINKS_FLAT = [
 	{ title: 'Janosik', site: 'MobyGames', url: 'https://www.mobygames.com/game/54771/janosik/', gallerySection: 'Amiga screenshots' },
 	{ title: 'Last Ninja Remix, The', site: 'MobyGames', url: 'https://www.mobygames.com/game/1423/the-last-ninja/', gallerySection: 'Amiga screenshots' },
 	{ title: 'Lemmings', site: 'MobyGames', url: 'https://www.mobygames.com/game/683/lemmings/', gallerySection: 'Amiga screenshots' },
-	{ title: 'Lemmings 2', site: 'MobyGames', url: 'https://www.mobygames.com/game/1603/lemmings-2-the-tribes/', gallerySection: 'Amiga screenshots' },
-	{ title: 'All New World Of Lemmings', site: 'MobyGames', url: 'https://www.mobygames.com/game/1752/the-lemmings-chronicles/', gallerySection: 'Amiga screenshots' },
 	{ title: 'Oh No! More Lemmings', site: 'MobyGames', url: 'https://www.mobygames.com/game/684/oh-no-more-lemmings/', gallerySection: 'Amiga screenshots' },
 	{ title: 'Holiday Lemmings 1994', site: 'MobyGames', url: 'https://www.mobygames.com/game/78986/holiday-lemmings/', gallerySection: 'Amiga screenshots' },
 	{ title: 'Sen', site: 'MobyGames', url: 'https://www.mobygames.com/game/66252/sen/', gallerySection: 'Amiga screenshots' },
@@ -252,8 +250,6 @@ async function fetchWogMods(source) {
 		'Janosik': 'http://www.mirsoft.info/gmb/music_info.php?id_ele=NTcz',
 		'Last Ninja Remix, The': 'http://www.mirsoft.info/gmb/music_info.php?id_ele=NjIz',
 		'Lemmings': 'http://www.mirsoft.info/gmb/music_info.php?id_ele=MTQyMzk=',
-		'Lemmings 2': 'http://www.mirsoft.info/gmb/music_info.php?id_ele=NjMx',
-		'Lemmings 3': 'http://www.mirsoft.info/gmb/music_info.php?id_ele=NjMy',
 		'Oh No! More Lemmings': 'http://www.mirsoft.info/gmb/music_info.php?id_ele=MTQ0MDY=',
 		'Holiday Lemmings': 'http://www.mirsoft.info/gmb/music_info.php?id_ele=MTQyMzg=',
 		'Sen': 'http://www.mirsoft.info/gmb/music_info.php?id_ele=OTE5',
@@ -289,7 +285,6 @@ async function fetchWogMods(source) {
 		'Hexen 2: Portal of Praevus': 'http://www.mirsoft.info/gmb/music_info.php?id_ele=MTQxNzA=',
 	};
 	const gameOptions = {
-		'http://www.mirsoft.info/gmb/music_info.php?id_ele=NjMy': { game: 'All New World Of Lemmings' },
 		'http://www.mirsoft.info/gmb/music_info.php?id_ele=NDY3': { game: 'Franko: The Crazy Revenge' },
 		'http://www.mirsoft.info/gmb/music_info.php?id_ele=MTg3Mg==': { game: 'Hexen II', source: 'World of Game MIDs', samples: 'resources/samples/Windows/fat2.bnk' },
 		'http://www.mirsoft.info/gmb/music_info.php?id_ele=MTQxNzA=': { game: 'Hexen II: Portal of Praevus', source: 'World of Game MIDs', samples: 'resources/samples/Windows/fat2.bnk' },

@@ -21,6 +21,7 @@ const sources = {
 };
 
 const PREPEND_LINKS = {
+	'All New World Of Lemmings': [{ title: 'Lemmings Chronicles', site: 'Gamus Pro', url: 'https://pro.gamus.space/PC/Lemmings_Chronicles' }],
 	'Battle Arena Toshinden': [{ title: 'Battle Arena Toshinden', site: 'Gamus Pro', url: 'https://pro.gamus.space/PC/Battle_Arena_Toshinden' }],
 	'Blood': [{ title: 'Blood', site: 'Gamus Pro', url: 'https://pro.gamus.space/PC/Blood' }],
 	'Carmageddon': [{ title: 'Carmageddon', site: 'Gamus Pro', url: 'https://pro.gamus.space/PC/Carmageddon' }],
